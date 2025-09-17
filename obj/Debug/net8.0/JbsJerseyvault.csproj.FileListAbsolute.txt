@@ -1,0 +1,4 @@
+C:\Users\jbabh\Desktop\Jbjersey\JbsJerseyvault\obj\Debug\net8.0\JbsJerseyvault.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jbabh\Desktop\Jbjersey\JbsJerseyvault\obj\Debug\net8.0\JbsJerseyvault.AssemblyInfoInputs.cache
+C:\Users\jbabh\Desktop\Jbjersey\JbsJerseyvault\obj\Debug\net8.0\JbsJerseyvault.AssemblyInfo.cs
+C:\Users\jbabh\Desktop\Jbjersey\JbsJerseyvault\obj\Debug\net8.0\JbsJerseyvault.csproj.CoreCompileInputs.cache
